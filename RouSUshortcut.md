@@ -48,7 +48,7 @@
 - 创建场景 alt + U
 - 透明模式 alt + F  帮助看没有对齐的点和线
 - 参考线 T
-- 量角器 Alt + P ![show](http://image109.360doc.com/DownloadImg/2018/03/0622/126487184_10_20180306102654113)
+- 量角器 Alt + P [show](http://www.360doc.com/content/18/0306/22/13671173_734870078.shtml)
 
 ---
 ChangeLog
