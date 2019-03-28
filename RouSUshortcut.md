@@ -46,9 +46,11 @@
 - 原位粘贴 ctrl + shift + V
 - 充满视窗 shift + Z
 - 创建场景 alt + U
-- 透明模式 alt + F  帮助看没有对齐的点和线
+- 透明模式 alt + X  帮助看没有对齐的点和线
 - 参考线 T
 - 量角器 Alt + P [show](http://www.360doc.com/content/18/0306/22/13671173_734870078.shtml)
+核心是可以找到弧线的圆心。
+- 路径跟随 alt + F
 
 ---
 ChangeLog
