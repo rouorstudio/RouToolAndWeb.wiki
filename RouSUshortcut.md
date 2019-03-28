@@ -19,11 +19,11 @@
 
 #### 隐藏类
 
-隐藏/Hide >>> Shift + H
+隐藏/Hide >>> <kbd>Shift</kbd> + H
 
-显示全部/Unhide All>>> Shift + A
+显示全部/Unhide All>>> <kbd>Shift</kbd> + A
 
-视图/组件编辑/隐藏剩余模型>>> Shift + B
+视图/组件编辑/隐藏剩余模型>>> <kbd>Shift</kbd> + B
 
 #### 群组组件
 
